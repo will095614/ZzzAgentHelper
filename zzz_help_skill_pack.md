@@ -79,9 +79,7 @@ Source repo: https://github.com/will095614/ZzzAgentHelper (multi-file version, s
 
 # Part 2 — Index & Router
 
-# ZZZ Knowledge Base — Index & Router
-
-**Full knowledge base:** Part 3 of this file (the full knowledge base). This index points into Part 3 by section and line range; line numbers below are absolute line numbers in this combined file. Line numbers match the 2026-12-03 merged revision; if the KB is edited later, section headings (§ numbers) are the stable anchors — regenerate line numbers from headings.
+**Full knowledge base:** Part 3 of this file (the full knowledge base). This index points into Part 3 by section and line range; line numbers below are absolute line numbers in this combined file. Line numbers match the 2026-12-03 revision (32% PEN addition); if the KB is edited later, section headings (§ numbers) are the stable anchors — regenerate line numbers from headings.
 
 ## How to answer (read this first)
 
@@ -112,54 +110,54 @@ Source repo: https://github.com/will095614/ZzzAgentHelper (multi-file version, s
 
 | § | Section | Lines |
 |---|---|---|
-| 1 | 1. Version & Roster | 219–306 |
-| 2 | 2. Progression Systems (what "max-out" costs) | 307–355 |
-| 3 | 3. Drive Disc System | 356–500 |
-| 4 | 4. Stat Theory & Graduation Tiers | 501–579 |
-| 5 | 5. Agent Graduation Entries | 580–1373 |
-| 6 | 6. New-Pull Playbook | 1374–1414 |
-| 7 | 7. Teams & Endgame | 1415–1441 |
-| 8 | 8. Source Ledger | 1442–1533 |
-| 9 | 9. EN ↔ zh-TW Lookup (bidirectional name/term table) | 1534–1721 |
+| 1 | 1. Version & Roster | 23–110 |
+| 2 | 2. Progression Systems (what "max-out" costs) | 305–353 |
+| 3 | 3. Drive Disc System | 354–499 |
+| 4 | 4. Stat Theory & Graduation Tiers | 500–578 |
+| 5 | 5. Agent Graduation Entries | 579–1372 |
+| 6 | 6. New-Pull Playbook | 1373–1413 |
+| 7 | 7. Teams & Endgame | 1414–1440 |
+| 8 | 8. Source Ledger | 1441–1535 |
+| 9 | 9. EN ↔ zh-TW Lookup (bidirectional name/term table) | 1536–1724 |
 
-Key subsections: §2.5 investment order (343–355) · §3.5 set catalog (448–488) · §3.6 combination logic (489–500) · §4.2 breakpoints (516–540) · §4.7 tiers (570–579) · §6 playbook (1374–1414) · §8.4 conflicts register (within §8) · §9 lookup (within §9).
+Key subsections: §2.5 investment order (341–353) · §3.5 set catalog (446–486) · §3.6 combination logic (487–499) · §4.2 breakpoints (515–539) · §4.7 tiers (569–578) · §6 playbook (1373–1413) · §8.4 conflicts register (within §8) · §9 lookup (within §9).
 
 ## Agent index (64 live Agents → §5 entry lines)
 
 | Agent | Lines | Agent | Lines |
 |---|---|---|---|
-| Ellen Joe | 586–597 | Burnice White | 976–987 |
-| Nekomiya Mana (Nekomata) | 598–609 | Tsukishiro Yanagi | 988–999 |
-| Soldier 11 | 610–621 | Hoshimi Miyabi | 1000–1011 |
-| Zhu Yuan | 622–633 | Vivian Banshee | 1012–1023 |
-| Asaba Harumasa | 634–645 | Alice Thymefield | 1024–1035 |
-| Evelyn Chevalier | 646–657 | Aria | 1036–1047 |
-| Soldier 0 - Anby | 658–669 | Promeia | 1048–1059 |
-| Hugo Vlad | 670–681 | Velina | 1060–1071 |
-| Seed | 682–693 | Remielle Dan | 1072–1083 |
-| Orphie Magnusson & Magus | 694–705 | Phoenix Reffaella | 1084–1095 |
-| Ye Shunguang | 706–717 | Piper Wheel | 1096–1107 |
-| Cissia | 718–729 | Alexandrina "Rina" Sebastiane | 1110–1121 |
-| Pyrois | 730–741 | Astra Yao | 1122–1133 |
-| Sigrid de l'Azur | 742–753 | Ukinami Yuzuha | 1134–1145 |
-| Severian Lowell | 754–765 | Lucia Elowen | 1146–1157 |
-| Anton Ivanov | 766–777 | Sunna | 1158–1169 |
-| Billy Kid | 778–789 | Nicole Demara | 1170–1181 |
-| Corin Wickes | 790–801 | Luciana "Lucy" de Montefio | 1182–1193 |
-| Von Lycaon | 806–817 | Soukaku | 1194–1205 |
-| Koleda Belobog | 818–829 | Caesar King | 1208–1219 |
-| Qingyi | 830–841 | Zhao | 1220–1231 |
-| Lighter | 842–853 | Robin | 1232–1243 |
-| Trigger | 854–865 | Ben Bigger | 1244–1255 |
-| Ju Fufu | 866–877 | Seth Lowell | 1256–1267 |
-| Dialyn | 878–889 | Pan Yinhu | 1268–1279 |
-| Nangong Yu | 890–901 | Yixuan | 1284–1295 |
-| Norma Hollowell | 902–913 | Yidhari Murphy | 1296–1307 |
-| Roxy Ifrita Pryce | 914–925 | Banyue | 1308–1319 |
-| Anby Demara | 926–937 | Starlight - Billy Kid | 1320–1331 |
-| Pulchra Fellini | 938–949 | Komano Manato | 1332–1343 |
-| Grace Howard | 952–963 | Claret Flint | 1348–1359 |
-| Jane Doe | 964–975 | Sunbringer | 1360–1373 |
+| Ellen Joe | 585–595 | Burnice White | 975–985 |
+| Nekomiya Mana (Nekomata) | 597–607 | Tsukishiro Yanagi | 987–997 |
+| Soldier 11 | 609–619 | Hoshimi Miyabi | 999–1009 |
+| Zhu Yuan | 621–631 | Vivian Banshee | 1011–1021 |
+| Asaba Harumasa | 633–643 | Alice Thymefield | 1023–1033 |
+| Evelyn Chevalier | 645–655 | Aria | 1035–1045 |
+| Soldier 0 - Anby | 657–667 | Promeia | 1047–1057 |
+| Hugo Vlad | 669–679 | Velina | 1059–1069 |
+| Seed | 681–691 | Remielle Dan | 1071–1081 |
+| Orphie Magnusson & Magus | 693–703 | Phoenix Reffaella | 1083–1093 |
+| Ye Shunguang | 705–715 | Piper Wheel | 1095–1105 |
+| Cissia | 717–727 | Alexandrina "Rina" Sebastiane | 1109–1119 |
+| Pyrois | 729–739 | Astra Yao | 1121–1131 |
+| Sigrid de l'Azur | 741–751 | Ukinami Yuzuha | 1133–1143 |
+| Severian Lowell | 753–763 | Lucia Elowen | 1145–1155 |
+| Anton Ivanov | 765–775 | Sunna | 1157–1167 |
+| Billy Kid | 777–787 | Nicole Demara | 1169–1179 |
+| Corin Wickes | 789–799 | Luciana "Lucy" de Montefio | 1181–1191 |
+| Von Lycaon | 805–815 | Soukaku | 1193–1203 |
+| Koleda Belobog | 817–827 | Caesar King | 1207–1217 |
+| Qingyi | 829–839 | Zhao | 1219–1229 |
+| Lighter | 841–851 | Robin | 1231–1241 |
+| Trigger | 853–863 | Ben Bigger | 1243–1253 |
+| Ju Fufu | 865–875 | Seth Lowell | 1255–1265 |
+| Dialyn | 877–887 | Pan Yinhu | 1267–1277 |
+| Nangong Yu | 889–899 | Yixuan | 1283–1293 |
+| Norma Hollowell | 901–911 | Yidhari Murphy | 1295–1305 |
+| Roxy Ifrita Pryce | 913–923 | Banyue | 1307–1317 |
+| Anby Demara | 925–935 | Starlight - Billy Kid | 1319–1329 |
+| Pulchra Fellini | 937–947 | Komano Manato | 1331–1341 |
+| Grace Howard | 951–961 | Claret Flint | 1347–1357 |
+| Jane Doe | 963–973 | Sunbringer | 1359–1371 |
 
 Agent order in §5: Attack (§5.1) → Stun (§5.2) → Anomaly (§5.3) → Support (§5.4) → Defense (§5.5) → Rupture (§5.6) → Armorer (§5.7). Upcoming Agents (Kafka etc.) are in §1.3 only — no §5 entry exists.
 
@@ -167,22 +165,22 @@ Agent order in §5: Attack (§5.1) → Stun (§5.2) → Anomaly (§5.3) → Supp
 
 | Set | Line | Set | Line |
 |---|---|---|---|
-| Swing Jazz | 454 | King of the Summit | 470 |
-| Chaotic Metal | 455 | Shadow Harmony | 471 |
-| Hormone Punk | 456 | Moonlight Lullaby | 472 |
-| Soul Rock | 457 | Phaethon's Melody | 473 |
-| Puffer Electro | 458 | Yunkui Tales | 474 |
-| Shockstar Disco | 459 | Dawn's Bloom | 475 |
-| Fanged Metal | 460 | Bunny in Wonderland | 476 |
-| Thunder Metal | 461 | Notes From the Chained | 477 |
-| Woodpecker Electro | 462 | White Water Ballad | 478 |
-| Freedom Blues | 463 | Shining Aria | 479 |
-| Inferno Metal | 464 | Thorned Rose | 480 |
-| Chaos Jazz | 465 | The Sky Ablaze | 481 |
-| Polar Metal | 466 | Feathered Fate | 482 |
-| Proto Punk | 467 | Wuthering Salon | 483 |
-| Astral Voice | 468 | Monument of the Star | 484 |
-| Branch & Blade Song | 469 | Bloodwing Nocturne | 485 |
+| Swing Jazz | 452 | King of the Summit | 274 |
+| Chaotic Metal | 453 | Shadow Harmony | 275 |
+| Hormone Punk | 454 | Moonlight Lullaby | 276 |
+| Soul Rock | 455 | Phaethon's Melody | 277 |
+| Puffer Electro | 456 | Yunkui Tales | 278 |
+| Shockstar Disco | 457 | Dawn's Bloom | 279 |
+| Fanged Metal | 458 | Bunny in Wonderland | 280 |
+| Thunder Metal | 459 | Notes From the Chained | 281 |
+| Woodpecker Electro | 460 | White Water Ballad | 282 |
+| Freedom Blues | 461 | Shining Aria | 283 |
+| Inferno Metal | 462 | Thorned Rose | 284 |
+| Chaos Jazz | 463 | The Sky Ablaze | 285 |
+| Polar Metal | 464 | Feathered Fate | 286 |
+| Proto Punk | 465 | Wuthering Salon | 287 |
+| Astral Voice | 466 | Monument of the Star | 288 |
+| Branch & Blade Song | 467 | Bloodwing Nocturne | 289 |
 
 ## Maintenance
 
@@ -190,7 +188,7 @@ Agent order in §5: Attack (§5.1) → Stun (§5.2) → Anomaly (§5.3) → Supp
 - After any KB edit, regenerate this index's line ranges from the KB headings (agents = `####` headings, sets = §3.5 table rows) and bump the version line above.
 - When a new game version drops, follow the update procedure in the KB front matter, then regenerate this index.
 
----
+
 
 # Part 3 — Knowledge Base
 
@@ -489,6 +487,7 @@ Notes: (1) Set effects are verbatim substance from Fandom Drive Disc overview (r
 ### 3.6 Combination logic
 
 - **4+2 is the default.** The 4pc carries the build identity; the 2pc patches the scarcest stat (CRIT Rate: Woodpecker; ATK: Hormone/Astral; PEN: Puffer; ER: Swing/Moonlight; AP: Freedom/Chaos; HP: Bunny/Yunkui; DEF: Thorned/Soul).
+- **32% PEN (CJK community term: 32穿）:** Puffer Electro 2pc (PEN Ratio +8%) + P5 PEN Ratio main (+24%) = **32% PEN Ratio**. The standard PEN build for Attack direct-damage Agents — and Miyabi — whose W-Engine grants no PEN. P5 PEN Ratio is taken only paired with Puffer 2pc; alone, 24% PEN generally loses to Attribute DMG 30% (DEF-zone math, §4.1). §5 marks the Agents where this pattern is the graduation line or a named alternative (Ye Shunguang, Sigrid, Severian, Miyabi).
 - **2+2+2 (rainbow)** is correct when: no 4pc uptime condition can be met (e.g., Inferno without Burning), the Agent is a pure stat-stick support (Rina PEN, Nicole AP), or transitional farming before the 4pc is complete. Rainbow is never the graduation endpoint for Attack/Stun mains except where §5 says so (Rina, Nicole, Soukaku variants).
 - **Breakpoint-first rule:** choose the 2pc that reaches the Agent's hard breakpoint (Miyabi AM 115 for Branch & Blade 4pc; King CR 50%; Alice AM 140; Phoenix AM 255). A 2pc that misses the breakpoint loses to one that hits it, regardless of generic stat value.
 - **Off-set pieces:** P1–P3 flats are the cheapest off-set slots (their mains are fixed; only subs matter). Spend Calibrators on P4–P6 of the 4pc set first; farm 2pc pieces last.
@@ -506,7 +505,7 @@ Damage = ATK zone × DMG-bonus zone × CRIT zone × DEF zone (PEN/DEF-shred) × 
 
 - **CRIT zone:** expected crit multiplier = 1 + CR×CD. Balance CR:CD near **1:2** until CR caps at 100% (in-combat). Past 100% CR, extra CR is dead unless the kit converts it (Norma, Dialyn, Claret, Sunbringer convert overflow — §5). Count in-combat CR (buffs, set procs, W-Engine) toward the cap, not just panel CR. Panel targets in §5 are pre-combat sheet values; several Agents cap at panel values well below 100% because Core/set/W-Engine bonuses close the gap in combat (§4.2 rows marked [inference] show the arithmetic). Ult-frequency Attack Agents also gain from Puffer Electro 4pc when Dialyn raises Ult frequency (§3.6).
 - **ATK zone:** ATK% and flat ATK dilute as team ATK buffs stack (Astra +1,200, Lucy, Sunna). PEN Ratio gains value as ATK buffs grow; Attribute DMG% gains value when the Agent's own DMG% sources are few. P5 choice per Agent is in §5 — do not generalize across Agents.
-- **DEF zone:** PEN Ratio and DEF-ignore/shred multiply against enemy DEF. Sharp DMG (Armorer) has its own DEF interaction: Monument 20% ignore and Thorned Rose are Armorer-only value.
+- **DEF zone:** PEN Ratio and DEF-ignore/shred multiply against enemy DEF — and dilute each other. The 32% PEN pattern (§3.6) gains value as team ATK buffs stack (the ATK zone dilutes, PEN does not) and against high-DEF enemies; it loses value in DEF-shred-heavy teams (Qingyi, Rina's PEN buff, M2 PEN grants) and against low-DEF enemies, where Attribute DMG P5 wins instead. Sharp DMG (Armorer) has its own DEF interaction: Monument 20% ignore and Thorned Rose are Armorer-only value.
 - **Anomaly zone:** Anomaly Proficiency (AP) scales Anomaly/Disorder/Abloom damage; Anomaly Mastery (AM) scales buildup speed. AP without AM builds too slowly; AM without AP hits soft. Disorder damage scales off the triggering Anomalies — pair Anomaly Agents whose gauges interact (§7). Named sub-archetypes: the **Abloom family** (Vivian, Aria, Promeia, Nangong Yu; Potential Vision Grace/Burnice join via Pulse/Afterburn Abloom procs), the **Vortex team** (Velina + Phoenix + Remielle), and **Polarity Disorder** (Yanagi, Nangong Yu; Kafka is not live — excluded). Several §5 AM figures are equipment floor values (base AM × P6/set multipliers), not thresholds — they are labeled as such.
 - **Stun zone:** Impact scales Daze; Stun DMG Multiplier is a separate multiplier active while the enemy is Stunned. Stun Agents split into pure-Daze (Shockstar) and buffer-Stun (King) — §3.6 rule applies.
 - **Sheer Force (Rupture):** Sheer Force = **30% ATK + 10% HP** (settled formula). Rupture damage scales off Sheer, not ATK alone — HP subs are damage subs for Rupture. Rupture Agents spend **Adrenaline**, not Energy — Energy Regen is a dead stat for them (P6 is HP%). Yunkui Tales is the Rupture set family. PEN Ratio, PEN, and DEF shred do not raise Sheer DMG (it already ignores DEF).
@@ -706,7 +705,7 @@ Uniform schema: Role · Discs · Mains · Subs & targets · W-Engines · Skills 
 #### Ye Shunguang — Honed Edge Attack (S, Yunkui Summit, 2.5)
 - **Role:** Honed Edge (Physical subtype) Ether Veil DPS; Qingming Sword states.
 - **Discs:** White Water Ballad 4 + Puffer Electro 2 or Woodpecker Electro 2 (Ether Veil crit: Veil CRIT Rate +10%, Attack Veil activation +10% CR/+10% ATK; both 2pc options are listed). Alt: Fanged Metal 4 (non-Veil teams).
-- **Mains:** **P4 ATK%** (CR need is low — see targets) · P5 Physical DMG (PEN Ratio / ATK% also listed) · P6 ATK%.
+- **Mains:** **P4 ATK%** (CR need is low — see targets) · P5 Physical DMG (PEN Ratio / ATK% also listed; the 32% PEN pattern — Puffer 2 + P5 PEN — is the CJK-line strongest below M2, margins single-source [LDShop guide calcs]; M2's PEN grants dilute it to parity) · P6 ATK%.
 - **Subs & targets:** Panel CRIT Rate **50.6%** [inference: Core +30% + White Water two-stage +20% = 50% cap; 50.6% is the reachable breakpoint] > CRIT DMG > ATK%. Veil uptime is the breakpoint — pair with Veil supports (Zhao/Sunna/Dialyn teams).
 - **W-Engines:** Cloudcleave Radiance > The Brimstone > Cannon Rotor > Street Superstar (F2P).
 - **Skills:** Basic = Special = Core > Chain > Dodge > Assist.
@@ -741,8 +740,8 @@ Uniform schema: Role · Discs · Mains · Subs & targets · W-Engines · Skills 
 
 #### Sigrid de l'Azur — Ice Attack (S, Airspace Patrol, 3.1)
 - **Role:** Stunned-target Ice DPS; Aerial Patrol Spear. Core F: CRIT Rate +33%→66%; Stun DMG Multiplier +20% vs Stunned. Additional: ATK +840; vs Contamination DMG +15%.
-- **Discs:** Dawn's Bloom 4 + Branch & Blade Song 2 (Game8). Prydwen-line alts: Hormone Punk 4 / Puffer Electro 4 with P5 PEN Ratio.
-- **Mains:** P4 CRIT DMG · P5 Ice DMG (PEN Ratio on the Prydwen-line alt) · P6 ATK%.
+- **Discs:** Dawn's Bloom 4 + Branch & Blade Song 2 (Game8). Prydwen-line alts: Hormone Punk 4 / Puffer Electro 4 with P5 PEN Ratio. CJK line: Dawn 4 + Puffer 2 with P5 PEN (32% PEN pattern) as the general default 2pc choice; swap P5 to Ice DMG against low-DEF enemies.
+- **Mains:** P4 CRIT DMG · P5 Ice DMG (PEN Ratio on the Prydwen-line alt and the CJK 32% PEN pattern) · P6 ATK%.
 - **Subs & targets:** CRIT DMG > CRIT Rate > ATK. Panel CRIT Rate **33.8%** is the 6-roll target (19.4 + 6×2.4 = 33.8 → 99.8% in-combat with Core +66%); a guaranteed 100% needs **36.2%** [inference]. CD-first building — Core supplies the CR.
 - **W-Engines:** Knight's Extolment > Myriad Eclipse > Deep Sea Visitor > The Brimstone > Marcato Desire > Cannon Rotor.
 - **Skills:** Core = Basic = Chain > Special > Dodge > Assist.
@@ -753,8 +752,8 @@ Uniform schema: Role · Discs · Mains · Subs & targets · W-Engines · Skills 
 
 #### Severian Lowell — Wind Attack (S, Metropolitan Order Division, 3.3)
 - **Role:** Wind CR-converting DPS; Azure Wind's Shadowhunt finisher. Core F: CRIT DMG +55%→60%, DMG +22.9%→25% (+27.5%→30% with a Wind teammate). Additional: +8.5 ATK per 1% CRIT Rate, cap at 100% CR. **M6 confirmed:** max Flow 150→180; Shadowhunt final hit +350% additional DMG multiplier; Windrise (5 Flow/s, 5s).
-- **Discs:** Dawn's Bloom 4 + Woodpecker Electro 2. Alts: Dawn 4 + Puffer Electro 2 (with signature); Dawn 4 + Wuthering Salon 2.
-- **Mains:** P4 CRIT Rate · P5 PEN Ratio or Wind DMG · P6 ATK%.
+- **Discs:** Dawn's Bloom 4 + Woodpecker Electro 2. Alts: Dawn 4 + Puffer Electro 2 (with signature — the 32% PEN pattern with P5 PEN); Dawn 4 + Wuthering Salon 2.
+- **Mains:** P4 CRIT Rate · P5 PEN Ratio (32% PEN pattern) or Wind DMG · P6 ATK%.
 - **Subs & targets:** Panel CRIT Rate **79.4%** (5 base + 24 signature advanced + 24 P4 + 11×2.4 rolls) → 99.4% in-combat (~+845 ATK); the full +850 cap needs panel **81.8%** (12 rolls) [inference] > CRIT DMG > ATK% > flat ATK.
 - **W-Engines:** Incarcerating Grip > Sol Exuvia > The Brimstone > Marcato Desire > Starlight Engine > Cannon Rotor.
 - **Skills:** Core = Basic = Special > Chain > Dodge > Assist.
@@ -999,8 +998,8 @@ Uniform schema: Role · Discs · Mains · Subs & targets · W-Engines · Skills 
 
 #### Hoshimi Miyabi — Frost Anomaly (S, Section 6, 1.4)
 - **Role:** Frost crit-Anomaly DPS; Shimotsuki burst. Core F: Frostburn-Break 1500% ATK Frost DMG (750→1500); Frostburn Anomaly Buildup taken +20%; Frost Buildup Rate +100%×CRIT Rate, cap +80%. Additional: Shimotsuki DMG +60%; Disorder → next Shimotsuki ignores 30% Ice RES.
-- **Discs:** Branch & Blade Song 4 + Woodpecker Electro 2. The 4pc needs AM ≥115.
-- **Mains:** P4 CRIT Rate · P5 Ice DMG · P6 ATK% (AM% only if AM 115 unmet without it).
+- **Discs:** Branch & Blade Song 4 + Woodpecker Electro 2. The 4pc needs AM ≥115. CJK variant: Puffer 2 + P5 PEN (32% PEN pattern) in ATK-buff-heavy teams [community pattern; Ice DMG remains the default].
+- **Mains:** P4 CRIT Rate · P5 Ice DMG (PEN Ratio on the CJK 32% PEN variant) · P6 ATK% (AM% only if AM 115 unmet without it).
 - **Subs & targets:** CRIT Rate to **80% panel** (100% in-combat) > CRIT DMG > ATK%. AM ≥115 gate — her base AM is 116, so the gate is met natively before discs. CR converts to buildup — CR is both crit and Anomaly stat here. AP 240 is a guide value with no mechanic basis (Frostburn-Break scales off ATK; base AP is 238) — do not present it as a requirement.
 - **W-Engines:** Hailstorm Shrine > Fusion Compiler > Electro Lip Gloss > Weeping Gemini (F2P).
 - **Skills:** Basic = Core > Special > Chain > Dodge > Assist.
@@ -1474,6 +1473,7 @@ Stop at Graduated (§4.7) unless the Agent is a main for score content. Perfect 
 | 19 | mintparm (JP, post-launch) | Sunbringer CR 128% (with LDShop) |
 | 20 | CJK sources (wikiwiki.jp, Bahamut, CN/JP/KO guides via gap-fill A) | Zhu Yuan Chaotic lean, King consensus, Evelyn Woodpecker, zh-TW terms |
 | 21 | GamesPress 2026-11-20 zh-TW release (gamespress.com/zh-TW/Zenless-Zone-Zero-Version-34-The-Finality-of-the-Day-Launches-December) | 菲林 (Polychrome), 長日終盡， 銳能， 十方鍛星， 蜃炎夢火， 蛛蛻遺歌 official zh-TW |
+| 22 | CJK build-pattern sources (2026-12-03): Moegirl ZZZ glossary （用語與梗）; LDShop Ye Shunguang guide; HoYoLAB Sigrid guide | 32% PEN （32穿） pattern definition and application (Attack direct-damage Agents, Miyabi); Ye/Sigrid 32% PEN lines — pattern existence corroborated across sources, damage margins single-source [guide calcs] |
 | 22 | zenless.gg official mirrors (City Fund, Filmgoer, Store) | 3.4 Calibrator/Core limited sources |
 | 23 | Fandom Logistics Shop / City Fund seasons / Hollow Zero licenses | Calibrator/Core permanent sources |
 | 24 | HoYoWiki agent list (wiki.hoyolab.com/pc/zzz/aggregate/8?lang=zh-tw) | Official zh-TW display names (full + short); 賽維里安； Kafka placeholder row |
@@ -1515,6 +1515,8 @@ Stop at Graduated (§4.7) unless the Agent is a main for score content. Perfect 
 **Resolved during audit (value in §5):** Monument 20% (not 16%) · Lucia Nursery +20% Core F (+10% is Lv.1) · Aria Core AP +90 (+45 is Lv.1) · Severian M6 +350% exists · Pulchra Binding Trap 30% (Game8 15% wrong) · Lucy Cheer On! Lv.12 22.6%+88 · Caesar ATK +1,000 flat, Seth AP +100 flat · Core A→F 405,000 Dennies (Game8 400,000 arithmetic error) · Shiyu 780 (740/720 superseded; 3,000 = Stable Node) · Potential Vision 13 Agents (11 = pre-3.4) · Storyteller = unreleased placeholder · No Lumiflux/Genesis Flare P5 · Stage 16 "Attendant and Bodyguard" · 異常掌控 / 愛芮 / 千夏 zh-TW settled · Zhu Yuan set contested-by-condition (both presented) · King/Shockstar by CR+Daze profile.
 
 **Merge adjudications (2026-12-03, preskills.md audit):** Game8's Monument of the Star set page currently shows 16% DEF-ignore — recorded as a source conflict; the release value stays **20%** (multi-line settled; 16% is the beta tell) and is not reversed. Dismantle "80% EXP/Dennies refund" — verified-blocked (sole source is one hedged forum post; no authoritative percentage exists; UNKNOWN stands). Vivian/Ju Fufu Potential Vision numbers (+21%/+15%) — beta-contaminated (the reporting source admits pre-release data; a second beta version disagrees) — blocked, values stay UNKNOWN. Dialyn "+1.4 Impact per 1% CR" — corrected: 1.4 is the Core Lv.1 value (F = 2.0; §5). Roxy caps 1,152/77 — corrected to 960/76.8 (the 1,152 figure traces to a rejected pre-live source). Seth Bunny in Wonderland 4pc — verified 2026-12-03 (Icy Veins + in-game recommendation order; absent from Game8's page) and entered as a conditional option (§5). Pyrois Radiowave Journey listing — removed (Rupture engine; dead passive on Attack).
+
+**Post-merge addition (2026-12-03, user-flagged gap):** the CJK community build pattern "32% PEN （32穿）" — Puffer Electro 2pc (+8%) + P5 PEN Ratio (+24%) — was present only as separate components; the named pattern, its pairing rule, and its per-Agent application (Ye Shunguang, Sigrid, Severian, Miyabi) are now entered in §3.6, §4.1, and §5 (ledger row 22). The original research was English-guide-driven and missed the CJK shorthand; component numbers were already correct.
 
 **Remaining UNKNOWN (do not estimate):**
 - B-Rank main-stat maxima (13 of 14 stats; CRIT DMG 16% single-source)

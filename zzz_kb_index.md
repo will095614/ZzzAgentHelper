@@ -1,12 +1,12 @@
 ---
 name: zzz-drive-disc-kb-index
 description: Fast index/router for the offline Zenless Zone Zero (ZZZ v3.4) Drive Disc & graduation knowledge base. Read this small file first, then jump to the exact line range in zzz_knowledge-base.md instead of loading the whole 157KB file. Covers all 64 live Agents, 32 Drive Disc sets, progression costs, and the EN↔zh-TW lookup table.
-version: "3.4 (merged revision 2026-12-03)"
+version: "3.4 (merged revision 2026-12-03; 32% PEN addition 2026-12-03)"
 ---
 
 # ZZZ Knowledge Base — Index & Router
 
-**Full knowledge base:** `zzz_knowledge-base.md` (same folder; 1,525 lines, ~157KB). This index points into it by section and line range. Line numbers match the 2026-12-03 merged revision; if the KB is edited later, section headings (§ numbers) are the stable anchors — regenerate line numbers from headings.
+**Full knowledge base:** `zzz_knowledge-base.md` (same folder; 1,530 lines, ~155KB). This index points into it by section and line range. Line numbers match the 2026-12-03 revision (32% PEN addition); if the KB is edited later, section headings (§ numbers) are the stable anchors — regenerate line numbers from headings.
 
 ## How to answer (read this first)
 
@@ -39,52 +39,52 @@ version: "3.4 (merged revision 2026-12-03)"
 |---|---|---|
 | 1 | 1. Version & Roster | 23–110 |
 | 2 | 2. Progression Systems (what "max-out" costs) | 111–159 |
-| 3 | 3. Drive Disc System | 160–304 |
-| 4 | 4. Stat Theory & Graduation Tiers | 305–383 |
-| 5 | 5. Agent Graduation Entries | 384–1177 |
-| 6 | 6. New-Pull Playbook | 1178–1218 |
-| 7 | 7. Teams & Endgame | 1219–1245 |
-| 8 | 8. Source Ledger | 1246–1337 |
-| 9 | 9. EN ↔ zh-TW Lookup (bidirectional name/term table) | 1338–1525 |
+| 3 | 3. Drive Disc System | 160–305 |
+| 4 | 4. Stat Theory & Graduation Tiers | 306–384 |
+| 5 | 5. Agent Graduation Entries | 385–1178 |
+| 6 | 6. New-Pull Playbook | 1179–1219 |
+| 7 | 7. Teams & Endgame | 1220–1246 |
+| 8 | 8. Source Ledger | 1247–1341 |
+| 9 | 9. EN ↔ zh-TW Lookup (bidirectional name/term table) | 1342–1530 |
 
-Key subsections: §2.5 investment order (147–159) · §3.5 set catalog (252–292) · §3.6 combination logic (293–304) · §4.2 breakpoints (320–344) · §4.7 tiers (374–383) · §6 playbook (1178–1218) · §8.4 conflicts register (within §8) · §9 lookup (within §9).
+Key subsections: §2.5 investment order (147–159) · §3.5 set catalog (252–292) · §3.6 combination logic (293–305) · §4.2 breakpoints (321–345) · §4.7 tiers (375–384) · §6 playbook (1179–1219) · §8.4 conflicts register (within §8) · §9 lookup (within §9).
 
 ## Agent index (64 live Agents → §5 entry lines)
 
 | Agent | Lines | Agent | Lines |
 |---|---|---|---|
-| Ellen Joe | 390–401 | Burnice White | 780–791 |
-| Nekomiya Mana (Nekomata) | 402–413 | Tsukishiro Yanagi | 792–803 |
-| Soldier 11 | 414–425 | Hoshimi Miyabi | 804–815 |
-| Zhu Yuan | 426–437 | Vivian Banshee | 816–827 |
-| Asaba Harumasa | 438–449 | Alice Thymefield | 828–839 |
-| Evelyn Chevalier | 450–461 | Aria | 840–851 |
-| Soldier 0 - Anby | 462–473 | Promeia | 852–863 |
-| Hugo Vlad | 474–485 | Velina | 864–875 |
-| Seed | 486–497 | Remielle Dan | 876–887 |
-| Orphie Magnusson & Magus | 498–509 | Phoenix Reffaella | 888–899 |
-| Ye Shunguang | 510–521 | Piper Wheel | 900–911 |
-| Cissia | 522–533 | Alexandrina "Rina" Sebastiane | 914–925 |
-| Pyrois | 534–545 | Astra Yao | 926–937 |
-| Sigrid de l'Azur | 546–557 | Ukinami Yuzuha | 938–949 |
-| Severian Lowell | 558–569 | Lucia Elowen | 950–961 |
-| Anton Ivanov | 570–581 | Sunna | 962–973 |
-| Billy Kid | 582–593 | Nicole Demara | 974–985 |
-| Corin Wickes | 594–605 | Luciana "Lucy" de Montefio | 986–997 |
-| Von Lycaon | 610–621 | Soukaku | 998–1009 |
-| Koleda Belobog | 622–633 | Caesar King | 1012–1023 |
-| Qingyi | 634–645 | Zhao | 1024–1035 |
-| Lighter | 646–657 | Robin | 1036–1047 |
-| Trigger | 658–669 | Ben Bigger | 1048–1059 |
-| Ju Fufu | 670–681 | Seth Lowell | 1060–1071 |
-| Dialyn | 682–693 | Pan Yinhu | 1072–1083 |
-| Nangong Yu | 694–705 | Yixuan | 1088–1099 |
-| Norma Hollowell | 706–717 | Yidhari Murphy | 1100–1111 |
-| Roxy Ifrita Pryce | 718–729 | Banyue | 1112–1123 |
-| Anby Demara | 730–741 | Starlight - Billy Kid | 1124–1135 |
-| Pulchra Fellini | 742–753 | Komano Manato | 1136–1147 |
-| Grace Howard | 756–767 | Claret Flint | 1152–1163 |
-| Jane Doe | 768–779 | Sunbringer | 1164–1177 |
+| Ellen Joe | 391–401 | Burnice White | 781–791 |
+| Nekomiya Mana (Nekomata) | 403–413 | Tsukishiro Yanagi | 793–803 |
+| Soldier 11 | 415–425 | Hoshimi Miyabi | 805–815 |
+| Zhu Yuan | 427–437 | Vivian Banshee | 817–827 |
+| Asaba Harumasa | 439–449 | Alice Thymefield | 829–839 |
+| Evelyn Chevalier | 451–461 | Aria | 841–851 |
+| Soldier 0 - Anby | 463–473 | Promeia | 853–863 |
+| Hugo Vlad | 475–485 | Velina | 865–875 |
+| Seed | 487–497 | Remielle Dan | 877–887 |
+| Orphie Magnusson & Magus | 499–509 | Phoenix Reffaella | 889–899 |
+| Ye Shunguang | 511–521 | Piper Wheel | 901–911 |
+| Cissia | 523–533 | Alexandrina "Rina" Sebastiane | 915–925 |
+| Pyrois | 535–545 | Astra Yao | 927–937 |
+| Sigrid de l'Azur | 547–557 | Ukinami Yuzuha | 939–949 |
+| Severian Lowell | 559–569 | Lucia Elowen | 951–961 |
+| Anton Ivanov | 571–581 | Sunna | 963–973 |
+| Billy Kid | 583–593 | Nicole Demara | 975–985 |
+| Corin Wickes | 595–605 | Luciana "Lucy" de Montefio | 987–997 |
+| Von Lycaon | 611–621 | Soukaku | 999–1009 |
+| Koleda Belobog | 623–633 | Caesar King | 1013–1023 |
+| Qingyi | 635–645 | Zhao | 1025–1035 |
+| Lighter | 647–657 | Robin | 1037–1047 |
+| Trigger | 659–669 | Ben Bigger | 1049–1059 |
+| Ju Fufu | 671–681 | Seth Lowell | 1061–1071 |
+| Dialyn | 683–693 | Pan Yinhu | 1073–1083 |
+| Nangong Yu | 695–705 | Yixuan | 1089–1099 |
+| Norma Hollowell | 707–717 | Yidhari Murphy | 1101–1111 |
+| Roxy Ifrita Pryce | 719–729 | Banyue | 1113–1123 |
+| Anby Demara | 731–741 | Starlight - Billy Kid | 1125–1135 |
+| Pulchra Fellini | 743–753 | Komano Manato | 1137–1147 |
+| Grace Howard | 757–767 | Claret Flint | 1153–1163 |
+| Jane Doe | 769–779 | Sunbringer | 1165–1177 |
 
 Agent order in §5: Attack (§5.1) → Stun (§5.2) → Anomaly (§5.3) → Support (§5.4) → Defense (§5.5) → Rupture (§5.6) → Armorer (§5.7). Upcoming Agents (Kafka etc.) are in §1.3 only — no §5 entry exists.
 
