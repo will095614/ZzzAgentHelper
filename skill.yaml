@@ -1,0 +1,5 @@
+name: "zzz_help"
+title: "ZZZ Help"
+description: "Answer Zenless Zone Zero Drive Disc build and character graduation questions offline from a verified knowledge base covering all 64 live Agents and 32 disc sets in version 3.4. Use for any ZZZ build, max-out, set, stat breakpoint, cost or team question."
+category: "Work and knowledge"
+include_in_prompt: true
