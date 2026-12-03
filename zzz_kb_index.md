@@ -1,12 +1,12 @@
 ---
 name: zzz-drive-disc-kb-index
 description: Fast index/router for the offline Zenless Zone Zero (ZZZ v3.4) Drive Disc & graduation knowledge base. Read this small file first, then jump to the exact line range in zzz_knowledge-base.md instead of loading the whole 157KB file. Covers all 64 live Agents, 32 Drive Disc sets, progression costs, and the EN↔zh-TW lookup table.
-version: "3.4 (2026-12-03 revision; 32% PEN + community-slang additions)"
+version: "3.4 (2026-12-03 revision; 32% PEN + build-slang additions)"
 ---
 
 # ZZZ Knowledge Base — Index & Router
 
-**Full knowledge base:** `zzz_knowledge-base.md` (same folder; 1,576 lines, ~165KB). This index points into it by section and line range. Line numbers match the 2026-12-03 revision (32% PEN + slang additions); if the KB is edited later, section headings (§ numbers) are the stable anchors — regenerate line numbers from headings.
+**Full knowledge base:** `zzz_knowledge-base.md` (same folder; 1,548 lines, ~159KB). This index points into it by section and line range. Line numbers match the 2026-12-03 revision (32% PEN + build-slang additions); if the KB is edited later, section headings (§ numbers) are the stable anchors — regenerate line numbers from headings.
 
 ## How to answer (read this first)
 
@@ -30,8 +30,7 @@ version: "3.4 (2026-12-03 revision; 32% PEN + community-slang additions)"
 | Stat caps & breakpoints | §4.2, then §5 entry |
 | Teams / endgame expectations | §7, §4.5 |
 | Version, banners, roster, upcoming Agents | §1.1–§1.3 |
-| Gacha: pity, 50/50, pull costs （保底/歪/墊池子） | §1.4 |
-| Community slang （32穿， 0+1, 主C, 拐， nicknames) | §9.6, then the anchored section |
+| Community build slang （32穿， 0+1, 主C, 拐， nicknames) | §9.6, then the anchored section |
 | EN↔zh-TW names & terms | §9 (Agents 9.1, sets 9.2, stats 9.3, systems 9.4, W-Engines 9.5, slang 9.6) |
 | "Where did this number come from?" | §8 source ledger; §8.4 conflicts & unknowns register |
 
@@ -39,54 +38,54 @@ version: "3.4 (2026-12-03 revision; 32% PEN + community-slang additions)"
 
 | § | Section | Lines |
 |---|---|---|
-| 1 | 1. Version & Roster | 23–122 |
-| 2 | 2. Progression Systems (what "max-out" costs) | 123–171 |
-| 3 | 3. Drive Disc System | 172–317 |
-| 4 | 4. Stat Theory & Graduation Tiers | 318–396 |
-| 5 | 5. Agent Graduation Entries | 397–1190 |
-| 6 | 6. New-Pull Playbook | 1191–1231 |
-| 7 | 7. Teams & Endgame | 1232–1258 |
-| 8 | 8. Source Ledger | 1259–1354 |
-| 9 | 9. EN ↔ zh-TW Lookup (bidirectional name/term table) | 1355–1576 |
+| 1 | 1. Version & Roster | 23–108 |
+| 2 | 2. Progression Systems (what "max-out" costs) | 109–157 |
+| 3 | 3. Drive Disc System | 158–303 |
+| 4 | 4. Stat Theory & Graduation Tiers | 304–382 |
+| 5 | 5. Agent Graduation Entries | 383–1176 |
+| 6 | 6. New-Pull Playbook | 1177–1217 |
+| 7 | 7. Teams & Endgame | 1218–1244 |
+| 8 | 8. Source Ledger | 1245–1340 |
+| 9 | 9. EN ↔ zh-TW Lookup (bidirectional name/term table) | 1341–1548 |
 
-Key subsections: §1.4 Signal Search (109–122) · §2.5 investment order (159–171) · §3.5 set catalog (264–304) · §3.6 combination logic (305–317) · §4.2 breakpoints (333–357) · §4.7 tiers (387–396) · §6 playbook (1191–1231) · §8.4 conflicts register (within §8) · §9.6 community slang (1540–1576).
+Key subsections: §2.5 investment order (145–157) · §3.5 set catalog (250–290) · §3.6 combination logic (291–303) · §4.2 breakpoints (319–343) · §4.7 tiers (373–382) · §6 playbook (1177–1217) · §8.4 conflicts register (within §8) · §9.6 community slang (1526–1548).
 
 ## Agent index (64 live Agents → §5 entry lines)
 
 | Agent | Lines | Agent | Lines |
 |---|---|---|---|
-| Ellen Joe | 403–413 | Burnice White | 793–803 |
-| Nekomiya Mana (Nekomata) | 415–425 | Tsukishiro Yanagi | 805–815 |
-| Soldier 11 | 427–437 | Hoshimi Miyabi | 817–827 |
-| Zhu Yuan | 439–449 | Vivian Banshee | 829–839 |
-| Asaba Harumasa | 451–461 | Alice Thymefield | 841–851 |
-| Evelyn Chevalier | 463–473 | Aria | 853–863 |
-| Soldier 0 - Anby | 475–485 | Promeia | 865–875 |
-| Hugo Vlad | 487–497 | Velina | 877–887 |
-| Seed | 499–509 | Remielle Dan | 889–899 |
-| Orphie Magnusson & Magus | 511–521 | Phoenix Reffaella | 901–911 |
-| Ye Shunguang | 523–533 | Piper Wheel | 913–923 |
-| Cissia | 535–545 | Alexandrina "Rina" Sebastiane | 927–937 |
-| Pyrois | 547–557 | Astra Yao | 939–949 |
-| Sigrid de l'Azur | 559–569 | Ukinami Yuzuha | 951–961 |
-| Severian Lowell | 571–581 | Lucia Elowen | 963–973 |
-| Anton Ivanov | 583–593 | Sunna | 975–985 |
-| Billy Kid | 595–605 | Nicole Demara | 987–997 |
-| Corin Wickes | 607–617 | Luciana "Lucy" de Montefio | 999–1009 |
-| Von Lycaon | 623–633 | Soukaku | 1011–1021 |
-| Koleda Belobog | 635–645 | Caesar King | 1025–1035 |
-| Qingyi | 647–657 | Zhao | 1037–1047 |
-| Lighter | 659–669 | Robin | 1049–1059 |
-| Trigger | 671–681 | Ben Bigger | 1061–1071 |
-| Ju Fufu | 683–693 | Seth Lowell | 1073–1083 |
-| Dialyn | 695–705 | Pan Yinhu | 1085–1095 |
-| Nangong Yu | 707–717 | Yixuan | 1101–1111 |
-| Norma Hollowell | 719–729 | Yidhari Murphy | 1113–1123 |
-| Roxy Ifrita Pryce | 731–741 | Banyue | 1125–1135 |
-| Anby Demara | 743–753 | Starlight - Billy Kid | 1137–1147 |
-| Pulchra Fellini | 755–765 | Komano Manato | 1149–1159 |
-| Grace Howard | 769–779 | Claret Flint | 1165–1175 |
-| Jane Doe | 781–791 | Sunbringer | 1177–1189 |
+| Ellen Joe | 389–399 | Burnice White | 779–789 |
+| Nekomiya Mana (Nekomata) | 401–411 | Tsukishiro Yanagi | 791–801 |
+| Soldier 11 | 413–423 | Hoshimi Miyabi | 803–813 |
+| Zhu Yuan | 425–435 | Vivian Banshee | 815–825 |
+| Asaba Harumasa | 437–447 | Alice Thymefield | 827–837 |
+| Evelyn Chevalier | 449–459 | Aria | 839–849 |
+| Soldier 0 - Anby | 461–471 | Promeia | 851–861 |
+| Hugo Vlad | 473–483 | Velina | 863–873 |
+| Seed | 485–495 | Remielle Dan | 875–885 |
+| Orphie Magnusson & Magus | 497–507 | Phoenix Reffaella | 887–897 |
+| Ye Shunguang | 509–519 | Piper Wheel | 899–909 |
+| Cissia | 521–531 | Alexandrina "Rina" Sebastiane | 913–923 |
+| Pyrois | 533–543 | Astra Yao | 925–935 |
+| Sigrid de l'Azur | 545–555 | Ukinami Yuzuha | 937–947 |
+| Severian Lowell | 557–567 | Lucia Elowen | 949–959 |
+| Anton Ivanov | 569–579 | Sunna | 961–971 |
+| Billy Kid | 581–591 | Nicole Demara | 973–983 |
+| Corin Wickes | 593–603 | Luciana "Lucy" de Montefio | 985–995 |
+| Von Lycaon | 609–619 | Soukaku | 997–1007 |
+| Koleda Belobog | 621–631 | Caesar King | 1011–1021 |
+| Qingyi | 633–643 | Zhao | 1023–1033 |
+| Lighter | 645–655 | Robin | 1035–1045 |
+| Trigger | 657–667 | Ben Bigger | 1047–1057 |
+| Ju Fufu | 669–679 | Seth Lowell | 1059–1069 |
+| Dialyn | 681–691 | Pan Yinhu | 1071–1081 |
+| Nangong Yu | 693–703 | Yixuan | 1087–1097 |
+| Norma Hollowell | 705–715 | Yidhari Murphy | 1099–1109 |
+| Roxy Ifrita Pryce | 717–727 | Banyue | 1111–1121 |
+| Anby Demara | 729–739 | Starlight - Billy Kid | 1123–1133 |
+| Pulchra Fellini | 741–751 | Komano Manato | 1135–1145 |
+| Grace Howard | 755–765 | Claret Flint | 1151–1161 |
+| Jane Doe | 767–777 | Sunbringer | 1163–1175 |
 
 Agent order in §5: Attack (§5.1) → Stun (§5.2) → Anomaly (§5.3) → Support (§5.4) → Defense (§5.5) → Rupture (§5.6) → Armorer (§5.7). Upcoming Agents (Kafka etc.) are in §1.3 only — no §5 entry exists.
 
@@ -94,22 +93,22 @@ Agent order in §5: Attack (§5.1) → Stun (§5.2) → Anomaly (§5.3) → Supp
 
 | Set | Line | Set | Line |
 |---|---|---|---|
-| Swing Jazz | 270 | King of the Summit | 286 |
-| Chaotic Metal | 271 | Shadow Harmony | 287 |
-| Hormone Punk | 272 | Moonlight Lullaby | 288 |
-| Soul Rock | 273 | Phaethon's Melody | 289 |
-| Puffer Electro | 274 | Yunkui Tales | 290 |
-| Shockstar Disco | 275 | Dawn's Bloom | 291 |
-| Fanged Metal | 276 | Bunny in Wonderland | 292 |
-| Thunder Metal | 277 | Notes From the Chained | 293 |
-| Woodpecker Electro | 278 | White Water Ballad | 294 |
-| Freedom Blues | 279 | Shining Aria | 295 |
-| Inferno Metal | 280 | Thorned Rose | 296 |
-| Chaos Jazz | 281 | The Sky Ablaze | 297 |
-| Polar Metal | 282 | Feathered Fate | 298 |
-| Proto Punk | 283 | Wuthering Salon | 299 |
-| Astral Voice | 284 | Monument of the Star | 300 |
-| Branch & Blade Song | 285 | Bloodwing Nocturne | 301 |
+| Swing Jazz | 256 | King of the Summit | 272 |
+| Chaotic Metal | 257 | Shadow Harmony | 273 |
+| Hormone Punk | 258 | Moonlight Lullaby | 274 |
+| Soul Rock | 259 | Phaethon's Melody | 275 |
+| Puffer Electro | 260 | Yunkui Tales | 276 |
+| Shockstar Disco | 261 | Dawn's Bloom | 277 |
+| Fanged Metal | 262 | Bunny in Wonderland | 278 |
+| Thunder Metal | 263 | Notes From the Chained | 279 |
+| Woodpecker Electro | 264 | White Water Ballad | 280 |
+| Freedom Blues | 265 | Shining Aria | 281 |
+| Inferno Metal | 266 | Thorned Rose | 282 |
+| Chaos Jazz | 267 | The Sky Ablaze | 283 |
+| Polar Metal | 268 | Feathered Fate | 284 |
+| Proto Punk | 269 | Wuthering Salon | 285 |
+| Astral Voice | 270 | Monument of the Star | 286 |
+| Branch & Blade Song | 271 | Bloodwing Nocturne | 287 |
 
 ## Maintenance
 

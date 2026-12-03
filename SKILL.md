@@ -31,7 +31,7 @@
 - Convert Agent names, set names and stat terms through the section 9 lookup table, which works in both directions.
 
 - Give the other language's term in parentheses on first use, then use the user's language consistently.
-- Users may ask in CJK community slang （32穿， 0+1, 主C, 拐， 歪， 保底， Agent nicknames such as 鯊魚妹 for Ellen). Resolve slang through section 9.6 of the knowledge base, then answer from the section it points to.
+- Users may ask in CJK community slang （32穿， 0+1, 主C, 拐， 歪詞條， 畢業， Agent nicknames such as 鯊魚妹 for Ellen). Resolve slang through section 9.6 of the knowledge base, then answer from the section it points to.
 
 ## Maintain the knowledge base
 

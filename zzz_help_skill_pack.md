@@ -52,7 +52,7 @@ Source repo: https://github.com/will095614/ZzzAgentHelper (multi-file version, s
 - Convert Agent names, set names and stat terms through the section 9 lookup table, which works in both directions.
 
 - Give the other language's term in parentheses on first use, then use the user's language consistently.
-- Users may ask in CJK community slang （32穿， 0+1, 主C, 拐， 歪， 保底， Agent nicknames such as 鯊魚妹 for Ellen). Resolve slang through section 9.6 of the knowledge base, then answer from the section it points to.
+- Users may ask in CJK community slang （32穿， 0+1, 主C, 拐， 歪詞條， 畢業， Agent nicknames such as 鯊魚妹 for Ellen). Resolve slang through section 9.6 of the knowledge base, then answer from the section it points to.
 
 ## Maintain the knowledge base
 
@@ -80,7 +80,7 @@ Source repo: https://github.com/will095614/ZzzAgentHelper (multi-file version, s
 
 # Part 2 — Index & Router
 
-**Full knowledge base:** Part 3 of this file (the full knowledge base). This index points into Part 3 by section and line range; line numbers below are absolute line numbers in this combined file. Line numbers match the 2026-12-03 revision (32% PEN + slang additions); if the KB is edited later, section headings (§ numbers) are the stable anchors — regenerate line numbers from headings.
+**Full knowledge base:** Part 3 of this file (the full knowledge base). This index points into Part 3 by section and line range; line numbers below are absolute line numbers in this combined file. Line numbers match the 2026-12-03 revision (32% PEN + build-slang additions); if the KB is edited later, section headings (§ numbers) are the stable anchors — regenerate line numbers from headings.
 
 ## How to answer (read this first)
 
@@ -104,8 +104,7 @@ Source repo: https://github.com/will095614/ZzzAgentHelper (multi-file version, s
 | Stat caps & breakpoints | §4.2, then §5 entry |
 | Teams / endgame expectations | §7, §4.5 |
 | Version, banners, roster, upcoming Agents | §1.1–§1.3 |
-| Gacha: pity, 50/50, pull costs （保底/歪/墊池子） | §1.4 |
-| Community slang （32穿， 0+1, 主C, 拐， nicknames) | §9.6, then the anchored section |
+| Community build slang （32穿， 0+1, 主C, 拐， nicknames) | §9.6, then the anchored section |
 | EN↔zh-TW names & terms | §9 (Agents 9.1, sets 9.2, stats 9.3, systems 9.4, W-Engines 9.5, slang 9.6) |
 | "Where did this number come from?" | §8 source ledger; §8.4 conflicts & unknowns register |
 
@@ -113,54 +112,54 @@ Source repo: https://github.com/will095614/ZzzAgentHelper (multi-file version, s
 
 | § | Section | Lines |
 |---|---|---|
-| 1 | 1. Version & Roster | 23–122 |
-| 2 | 2. Progression Systems (what "max-out" costs) | 320–368 |
-| 3 | 3. Drive Disc System | 369–514 |
-| 4 | 4. Stat Theory & Graduation Tiers | 515–593 |
-| 5 | 5. Agent Graduation Entries | 594–1387 |
-| 6 | 6. New-Pull Playbook | 1388–1428 |
-| 7 | 7. Teams & Endgame | 1429–1455 |
-| 8 | 8. Source Ledger | 1456–1551 |
-| 9 | 9. EN ↔ zh-TW Lookup (bidirectional name/term table) | 1552–1773 |
+| 1 | 1. Version & Roster | 23–108 |
+| 2 | 2. Progression Systems (what "max-out" costs) | 305–353 |
+| 3 | 3. Drive Disc System | 354–499 |
+| 4 | 4. Stat Theory & Graduation Tiers | 500–578 |
+| 5 | 5. Agent Graduation Entries | 579–1372 |
+| 6 | 6. New-Pull Playbook | 1373–1413 |
+| 7 | 7. Teams & Endgame | 1414–1440 |
+| 8 | 8. Source Ledger | 1441–1536 |
+| 9 | 9. EN ↔ zh-TW Lookup (bidirectional name/term table) | 1537–1744 |
 
-Key subsections: §1.4 Signal Search (306–319) · §2.5 investment order (356–368) · §3.5 set catalog (461–501) · §3.6 combination logic (502–514) · §4.2 breakpoints (530–554) · §4.7 tiers (584–593) · §6 playbook (1388–1428) · §8.4 conflicts register (within §8) · §9.6 community slang (1737–1773).
+Key subsections: §2.5 investment order (341–353) · §3.5 set catalog (446–486) · §3.6 combination logic (487–499) · §4.2 breakpoints (515–539) · §4.7 tiers (569–578) · §6 playbook (1373–1413) · §8.4 conflicts register (within §8) · §9.6 community slang (1722–1744).
 
 ## Agent index (64 live Agents → §5 entry lines)
 
 | Agent | Lines | Agent | Lines |
 |---|---|---|---|
-| Ellen Joe | 600–610 | Burnice White | 990–1000 |
-| Nekomiya Mana (Nekomata) | 612–622 | Tsukishiro Yanagi | 1002–1012 |
-| Soldier 11 | 624–634 | Hoshimi Miyabi | 1014–1024 |
-| Zhu Yuan | 636–646 | Vivian Banshee | 1026–1036 |
-| Asaba Harumasa | 648–658 | Alice Thymefield | 1038–1048 |
-| Evelyn Chevalier | 660–670 | Aria | 1050–1060 |
-| Soldier 0 - Anby | 672–682 | Promeia | 1062–1072 |
-| Hugo Vlad | 684–694 | Velina | 1074–1084 |
-| Seed | 696–706 | Remielle Dan | 1086–1096 |
-| Orphie Magnusson & Magus | 708–718 | Phoenix Reffaella | 1098–1108 |
-| Ye Shunguang | 720–730 | Piper Wheel | 1110–1120 |
-| Cissia | 732–742 | Alexandrina "Rina" Sebastiane | 1124–1134 |
-| Pyrois | 744–754 | Astra Yao | 1136–1146 |
-| Sigrid de l'Azur | 756–766 | Ukinami Yuzuha | 1148–1158 |
-| Severian Lowell | 768–778 | Lucia Elowen | 1160–1170 |
-| Anton Ivanov | 780–790 | Sunna | 1172–1182 |
-| Billy Kid | 792–802 | Nicole Demara | 1184–1194 |
-| Corin Wickes | 804–814 | Luciana "Lucy" de Montefio | 1196–1206 |
-| Von Lycaon | 820–830 | Soukaku | 1208–1218 |
-| Koleda Belobog | 832–842 | Caesar King | 1222–1232 |
-| Qingyi | 844–854 | Zhao | 1234–1244 |
-| Lighter | 856–866 | Robin | 1246–1256 |
-| Trigger | 868–878 | Ben Bigger | 1258–1268 |
-| Ju Fufu | 880–890 | Seth Lowell | 1270–1280 |
-| Dialyn | 892–902 | Pan Yinhu | 1282–1292 |
-| Nangong Yu | 904–914 | Yixuan | 1298–1308 |
-| Norma Hollowell | 916–926 | Yidhari Murphy | 1310–1320 |
-| Roxy Ifrita Pryce | 928–938 | Banyue | 1322–1332 |
-| Anby Demara | 940–950 | Starlight - Billy Kid | 1334–1344 |
-| Pulchra Fellini | 952–962 | Komano Manato | 1346–1356 |
-| Grace Howard | 966–976 | Claret Flint | 1362–1372 |
-| Jane Doe | 978–988 | Sunbringer | 1374–1386 |
+| Ellen Joe | 585–595 | Burnice White | 975–985 |
+| Nekomiya Mana (Nekomata) | 597–607 | Tsukishiro Yanagi | 987–997 |
+| Soldier 11 | 609–619 | Hoshimi Miyabi | 999–1009 |
+| Zhu Yuan | 621–631 | Vivian Banshee | 1011–1021 |
+| Asaba Harumasa | 633–643 | Alice Thymefield | 1023–1033 |
+| Evelyn Chevalier | 645–655 | Aria | 1035–1045 |
+| Soldier 0 - Anby | 657–667 | Promeia | 1047–1057 |
+| Hugo Vlad | 669–679 | Velina | 1059–1069 |
+| Seed | 681–691 | Remielle Dan | 1071–1081 |
+| Orphie Magnusson & Magus | 693–703 | Phoenix Reffaella | 1083–1093 |
+| Ye Shunguang | 705–715 | Piper Wheel | 1095–1105 |
+| Cissia | 717–727 | Alexandrina "Rina" Sebastiane | 1109–1119 |
+| Pyrois | 729–739 | Astra Yao | 1121–1131 |
+| Sigrid de l'Azur | 741–751 | Ukinami Yuzuha | 1133–1143 |
+| Severian Lowell | 753–763 | Lucia Elowen | 1145–1155 |
+| Anton Ivanov | 765–775 | Sunna | 1157–1167 |
+| Billy Kid | 777–787 | Nicole Demara | 1169–1179 |
+| Corin Wickes | 789–799 | Luciana "Lucy" de Montefio | 1181–1191 |
+| Von Lycaon | 805–815 | Soukaku | 1193–1203 |
+| Koleda Belobog | 817–827 | Caesar King | 1207–1217 |
+| Qingyi | 829–839 | Zhao | 1219–1229 |
+| Lighter | 841–851 | Robin | 1231–1241 |
+| Trigger | 853–863 | Ben Bigger | 1243–1253 |
+| Ju Fufu | 865–875 | Seth Lowell | 1255–1265 |
+| Dialyn | 877–887 | Pan Yinhu | 1267–1277 |
+| Nangong Yu | 889–899 | Yixuan | 1283–1293 |
+| Norma Hollowell | 901–911 | Yidhari Murphy | 1295–1305 |
+| Roxy Ifrita Pryce | 913–923 | Banyue | 1307–1317 |
+| Anby Demara | 925–935 | Starlight - Billy Kid | 1319–1329 |
+| Pulchra Fellini | 937–947 | Komano Manato | 1331–1341 |
+| Grace Howard | 951–961 | Claret Flint | 1347–1357 |
+| Jane Doe | 963–973 | Sunbringer | 1359–1371 |
 
 Agent order in §5: Attack (§5.1) → Stun (§5.2) → Anomaly (§5.3) → Support (§5.4) → Defense (§5.5) → Rupture (§5.6) → Armorer (§5.7). Upcoming Agents (Kafka etc.) are in §1.3 only — no §5 entry exists.
 
@@ -168,22 +167,22 @@ Agent order in §5: Attack (§5.1) → Stun (§5.2) → Anomaly (§5.3) → Supp
 
 | Set | Line | Set | Line |
 |---|---|---|---|
-| Swing Jazz | 467 | King of the Summit | 286 |
-| Chaotic Metal | 468 | Shadow Harmony | 287 |
-| Hormone Punk | 469 | Moonlight Lullaby | 288 |
-| Soul Rock | 470 | Phaethon's Melody | 289 |
-| Puffer Electro | 471 | Yunkui Tales | 290 |
-| Shockstar Disco | 472 | Dawn's Bloom | 291 |
-| Fanged Metal | 473 | Bunny in Wonderland | 292 |
-| Thunder Metal | 474 | Notes From the Chained | 293 |
-| Woodpecker Electro | 475 | White Water Ballad | 294 |
-| Freedom Blues | 476 | Shining Aria | 295 |
-| Inferno Metal | 477 | Thorned Rose | 296 |
-| Chaos Jazz | 478 | The Sky Ablaze | 297 |
-| Polar Metal | 479 | Feathered Fate | 298 |
-| Proto Punk | 480 | Wuthering Salon | 299 |
-| Astral Voice | 481 | Monument of the Star | 300 |
-| Branch & Blade Song | 482 | Bloodwing Nocturne | 301 |
+| Swing Jazz | 452 | King of the Summit | 272 |
+| Chaotic Metal | 453 | Shadow Harmony | 273 |
+| Hormone Punk | 454 | Moonlight Lullaby | 274 |
+| Soul Rock | 455 | Phaethon's Melody | 275 |
+| Puffer Electro | 456 | Yunkui Tales | 276 |
+| Shockstar Disco | 457 | Dawn's Bloom | 277 |
+| Fanged Metal | 458 | Bunny in Wonderland | 278 |
+| Thunder Metal | 459 | Notes From the Chained | 279 |
+| Woodpecker Electro | 460 | White Water Ballad | 280 |
+| Freedom Blues | 461 | Shining Aria | 281 |
+| Inferno Metal | 462 | Thorned Rose | 282 |
+| Chaos Jazz | 463 | The Sky Ablaze | 283 |
+| Polar Metal | 464 | Feathered Fate | 284 |
+| Proto Punk | 465 | Wuthering Salon | 285 |
+| Astral Voice | 466 | Monument of the Star | 286 |
+| Branch & Blade Song | 467 | Bloodwing Nocturne | 287 |
 
 ## Maintenance
 
@@ -302,20 +301,6 @@ Agent order in §5: Attack (§5.1) → Stun (§5.2) → Anomaly (§5.3) → Supp
 - **Cecilia Lorei** (S Wind Support, Angels of Delusion) — expected 3.5 first half; date unconfirmed (2027-01-13 vs 01-22 reports conflict).
 - **Hugie Hermond** (S Ice Rupture, Ridu Times) — expected 3.5 second half, unconfirmed.
 - **The Storyteller** — Season 3 story narrator; debuts in the 3.4 main story; not a banner Agent. Playability UNKNOWN.
-
-### 1.4 Signal Search (gacha) — rates & guarantees
-
-One search = 160 Polychrome or 1 tape (Encrypted Master Tape for limited channels, Master Tape for Stable, Boopon for Bangboo). Pity counters are per channel family (Exclusive Agents share one counter across concurrent boards; W-Engines share theirs; Stable and Bangboo count separately) and carry over between banners of the same family. Rates below are the official in-game Details values (ledger row 23).
-
-- **Exclusive Channel (limited Agents):** S-Rank base 0.6% (consolidated 1.6% with guarantee); an S-Rank is guaranteed within **90 searches** (hard pity). Each S-Rank has a **50%** chance to be the featured Agent; after a miss, the next S-Rank is guaranteed featured. Worst case for a featured Agent: 180 searches = 28,800 Polychrome. S-Rank Signal Customization (3.x) lets the player pre-select 6 of the 9 off-banner S Agents that a lost 50/50 can produce.
-- **W-Engine Channel:** S-Rank base 1.0% (consolidated 2.0%); guaranteed within **80 searches**; **75%** featured chance, miss → next S-Rank guaranteed featured. Worst case: 160 searches = 25,600 Polychrome.
-- **A-Rank floor:** at least one A-Rank or above every 10 searches on Agent/W-Engine channels; the A counter is independent and pulling an A does not reset the S counter.
-- **Stable Channel （常駐）:** same 0.6%/90 math, no featured rule; after the beginner phase the S pool mixes Agents and W-Engines. At **300 searches** a one-time selector grants one standard S Agent. Beginner rules: the first five 10-searches cost 8 Master Tapes each; the first S-Rank is an Agent and is guaranteed within the first 50 searches.
-- **Bangboo Channel:** S-Rank base 1.0%, guaranteed within 80 searches, always the selected S Bangboo; Boopons only (no Polychrome conversion).
-- **Rescreening / Reverberation （獨家重映／音擎迴響， 2.5+):** rerun channels where the player picks one of three past featured S Agents/W-Engines; the first S-Rank of the period is guaranteed to be the pick, and the first 10-search costs 8 tapes. Own pity family; the regular 90/80 hard pity carries to the next period.
-- **Soft pity:** community-tracked rate ramp starting around search 75 (Agents) / 64–65 (W-Engines, Bangboo) — **not an official published rate**; plan budgets on hard pity. CJK terms for this system （小保底／大保底／歪／墊池子／不歪池） are in §9.6.
-
----
 
 ## 2. Progression Systems (what "max-out" costs)
 
@@ -521,7 +506,7 @@ Damage = ATK zone × DMG-bonus zone × CRIT zone × DEF zone (PEN/DEF-shred) × 
 - **CRIT zone:** expected crit multiplier = 1 + CR×CD. Balance CR:CD near **1:2** until CR caps at 100% (in-combat). Past 100% CR, extra CR is dead unless the kit converts it (Norma, Dialyn, Claret, Sunbringer convert overflow — §5). Count in-combat CR (buffs, set procs, W-Engine) toward the cap, not just panel CR. Panel targets in §5 are pre-combat sheet values; several Agents cap at panel values well below 100% because Core/set/W-Engine bonuses close the gap in combat (§4.2 rows marked [inference] show the arithmetic). Ult-frequency Attack Agents also gain from Puffer Electro 4pc when Dialyn raises Ult frequency (§3.6).
 - **ATK zone:** ATK% and flat ATK dilute as team ATK buffs stack (Astra +1,200, Lucy, Sunna). PEN Ratio gains value as ATK buffs grow; Attribute DMG% gains value when the Agent's own DMG% sources are few. P5 choice per Agent is in §5 — do not generalize across Agents.
 - **DEF zone:** PEN Ratio and DEF-ignore/shred multiply against enemy DEF — and dilute each other. The 32% PEN pattern (§3.6) gains value as team ATK buffs stack (the ATK zone dilutes, PEN does not) and against high-DEF enemies; it loses value when DEF reduction or PEN buffs already stack (Nicole's Core DEF reduction — the only Agent-applied DEF shred — Rina's PEN buff, M2 PEN grants) and against low-DEF enemies, where Attribute DMG P5 wins instead. Sharp DMG (Armorer) has its own DEF interaction: Monument 20% ignore and Thorned Rose are Armorer-only value.
-- **Anomaly zone:** Anomaly Proficiency (AP) scales Anomaly/Disorder/Abloom damage; Anomaly Mastery (AM) scales buildup speed. AP without AM builds too slowly; AM without AP hits soft. Disorder damage scales off the triggering Anomalies — pair Anomaly Agents whose gauges interact (§7). **Gauge ownership:** an Anomaly proc's damage is weighted by its contributors' AP, so a same-attribute teammate with low AP who helps fill the gauge dilutes the main Anomaly Agent's proc (CJK: 異常條污染） — keep same-attribute teammates' AP comparable or let the main carry the gauge. **Gauge lock （鎖條）:** some hits cannot trigger Stun or Anomaly directly — the gauge can sit full until a qualifying hit lands (light attacks do not trigger Stun; off-field and Bangboo hits do not trigger Anomaly), and certain enemy states lock the gauge entirely. Named sub-archetypes: the **Abloom family** (Vivian, Aria, Promeia, Nangong Yu; Potential Vision Grace/Burnice join via Pulse/Afterburn Abloom procs), the **Vortex team** (Velina + Phoenix + Remielle), and **Polarity Disorder** (Yanagi, Nangong Yu; Kafka is not live — excluded). Several §5 AM figures are equipment floor values (base AM × P6/set multipliers), not thresholds — they are labeled as such.
+- **Anomaly zone:** Anomaly Proficiency (AP) scales Anomaly/Disorder/Abloom damage; Anomaly Mastery (AM) scales buildup speed. AP without AM builds too slowly; AM without AP hits soft. Disorder damage scales off the triggering Anomalies — pair Anomaly Agents whose gauges interact (§7). **Gauge ownership:** an Anomaly proc's damage is weighted by its contributors' AP, so a same-attribute teammate with low AP who helps fill the gauge dilutes the main Anomaly Agent's proc (CJK: 異常條污染） — keep same-attribute teammates' AP comparable or let the main carry the gauge. Named sub-archetypes: the **Abloom family** (Vivian, Aria, Promeia, Nangong Yu; Potential Vision Grace/Burnice join via Pulse/Afterburn Abloom procs), the **Vortex team** (Velina + Phoenix + Remielle), and **Polarity Disorder** (Yanagi, Nangong Yu; Kafka is not live — excluded). Several §5 AM figures are equipment floor values (base AM × P6/set multipliers), not thresholds — they are labeled as such.
 - **Stun zone:** Impact scales Daze; Stun DMG Multiplier is a separate multiplier active while the enemy is Stunned. Stun Agents split into pure-Daze (Shockstar) and buffer-Stun (King) — §3.6 rule applies.
 - **Sheer Force (Rupture):** Sheer Force = **30% ATK + 10% HP** (settled formula). Rupture damage scales off Sheer, not ATK alone — HP subs are damage subs for Rupture. Rupture Agents spend **Adrenaline**, not Energy — Energy Regen is a dead stat for them (P6 is HP%). Yunkui Tales is the Rupture set family. PEN Ratio, PEN, and DEF shred do not raise Sheer DMG (it already ignores DEF).
 - **Armorer / Sharp:** Armorer Agents (Claret, Sunbringer) deal Sharp DMG scaling off DEF. DEF% mains and DEF subs are damage stats; ATK is dead. Armorers spend **Sharpness** instead of Energy — Energy Regen is ineffective. Crits roll **Laceration checks**: CRIT Rate past 100% grants a second check on the excess, and 200% in-combat CR guarantees it — CR past 100% is not dead. Gash stacks to 3; **Maim** consumes 1 Gash stack (Maim's AoE, where present, is skill-specific, not a specialty rule). Both Armorers' Cores convert initial CRIT DMG → CRIT Rate at 0.35% per 1%. Thorned Rose CRIT tiers sit at initial DEF ≥1,000 (+8%) / ≥1,800 (+16%); Monument (20% Fire Sharp DEF-ignore) is the endgame 4pc.
@@ -1447,7 +1432,7 @@ Stop at Graduated (§4.7) unless the Agent is a main for score content. Perfect 
 ### 7.3 Endgame by tier
 
 - **Usable:** story, Hollow Zero, Shiyu Frontiers 1–3.
-- **Graduated:** Shiyu Frontier 5 full clear (780 Polychrome/cycle), Deadly Assault 9 stars (300 Polychrome/cycle). Score thresholds (in-game, community-recorded): Deadly Assault 3★ = 20,000 pts per stage （滿星）; Shiyu (2.5+) S-rank = 25,000 pts per stage. The three Deadly Assault boss rooms and Shiyu Frontier 5's three nodes are called 上／中／下路 (top/mid/bottom lanes).
+- **Graduated:** Shiyu Frontier 5 full clear (780 Polychrome/cycle), Deadly Assault 9 stars (300 Polychrome/cycle).
 - **Perfect:** score/speed chasing; Deadly Assault Adversity cosmetics.
 - Cycle rhythm: Shiyu Critical Node and Deadly Assault alternate ~every 14 days (Fridays). Plan disc farms around the cycle the Agent must clear.
 
@@ -1489,7 +1474,7 @@ Stop at Graduated (§4.7) unless the Agent is a main for score content. Perfect 
 | 20 | CJK sources (wikiwiki.jp, Bahamut, CN/JP/KO guides via gap-fill A) | Zhu Yuan Chaotic lean, King consensus, Evelyn Woodpecker, zh-TW terms |
 | 21 | GamesPress 2026-11-20 zh-TW release (gamespress.com/zh-TW/Zenless-Zone-Zero-Version-34-The-Finality-of-the-Day-Launches-December) | 菲林 (Polychrome), 長日終盡， 銳能， 十方鍛星， 蜃炎夢火， 蛛蛻遺歌 official zh-TW |
 | 22 | CJK build-pattern sources (2026-12-03): Moegirl ZZZ glossary （用語與梗）; LDShop Ye Shunguang guide; HoYoLAB Sigrid guide | 32% PEN （32穿） pattern definition and application (Attack direct-damage Agents, Miyabi); Ye/Sigrid 32% PEN lines — pattern existence corroborated across sources, damage margins single-source [guide calcs] |
-| 23 | Community-slang & gacha audit (2026-12-03): Moegirl ZZZ glossary （用語與梗， updated 2026-12-01, full text read); official Signal Search Details rates via Mythossian guide + ONE Esports + MMO Culture (three lines agree) | §9.6 slang glossary and Agent nicknames; §1.4 Signal Search rates/guarantees (90/50-50, 80/75-25, A-floor 10, Stable 300 selector, beginner 50); soft-pity ramps are community-tracked, labeled as such; Deadly Assault 20,000 / Shiyu 25,000 score thresholds (in-game, community-recorded) |
+| 23 | Community-slang audit (2026-12-03): Moegirl ZZZ glossary （用語與梗， updated 2026-12-01, full text read) | §9.6 build-scoped slang glossary and Agent nicknames; §4.1 gauge-ownership note. Gacha rates and combat-execution slang were audited but excluded by scope decision (2026-12-03): this KB covers character building and Drive Disc configuration only |
 | 22 | zenless.gg official mirrors (City Fund, Filmgoer, Store) | 3.4 Calibrator/Core limited sources |
 | 23 | Fandom Logistics Shop / City Fund seasons / Hollow Zero licenses | Calibrator/Core permanent sources |
 | 24 | HoYoWiki agent list (wiki.hoyolab.com/pc/zzz/aggregate/8?lang=zh-tw) | Official zh-TW display names (full + short); 賽維里安； Kafka placeholder row |
@@ -1734,36 +1719,22 @@ Each name below was verified item-by-item against the Fandom Other Languages Tra
 
 **Coverage gap:** the full W-Engine roster is 107; **30 names remain UNVERIFIED** (mostly B-Rank series — Lunar, Magnetic Storm, Identity, Vortex, Reverb — and A-Ranks incl. Cannon Rotor, Boisterous Echoes, Bunny Band, Reel Projector, Half-Sugar Bunny, The Simmering Pot, Six Shooter, Unfettered Game Ball, Metanukimorphosis, Dreamlit Hearth, Catty Luck, Bloodmarrow Coffer, Candlelit Scheme, (Cinder) Cobalt). The audited 75-name subset must not be presented as the full table. For unverified engines keep the English name in zh-TW answers (e.g., "Bloodmarrow Coffer（挽晝音擎）") rather than inventing a translation.
 
-### 9.6 Community slang (CJK player terms → meaning → KB anchor)
+### 9.6 Community slang (CJK build terms → meaning → KB anchor)
 
-Players often ask using community shorthand. Resolve the term here, then answer from the anchored section. Source: Moegirl ZZZ glossary （用語與梗， updated 2026-12-01; ledger row 23). Terms are CN-community forms; zh-TW players use largely the same slang.
+Players often ask using community shorthand. Resolve the term here, then answer from the anchored section. Scope: character building and Drive Disc configuration only — gacha and combat-execution slang are intentionally excluded. Source: Moegirl ZZZ glossary （用語與梗， updated 2026-12-01; ledger row 23). Terms are CN-community forms; zh-TW players use largely the same slang.
 
-**Gacha （調頻）** — mechanics in §1.4.
-- 卡池／池 = a Signal Search banner/channel. 抽卡 = to pull. 金／紫／藍 = S/A/B rarity (gold/purple/blue).
-- 小保底 = the next S-Rank within 90 (Agent) / 80 (W-Engine) searches, which may miss the featured item. 大保底 = the guaranteed featured S-Rank (worst case 180 / 160 searches; Bangboo 80).
-- 歪 = losing the 50/50 (or 75/25) to an off-banner S; also used for disc rolls landing on unwanted substats （歪詞條）.
-- 墊池子／墊 = pulling on a banner you do not want (usually to fish for a featured A-Rank, 撈A級） to build pity for a later banner; risks an early featured S wasting the guarantee.
-- 不歪池 （八折不歪池） = Rescreening/Reverberation channels: first S guaranteed to be your pick, first 10-search at 8 tapes (§1.4).
-- 十連雙黃 = two S-Ranks in one 10-search. 出貨／出金 = pulling the featured S (or any S). 648 = spending money (top-up slang). 專武 = signature W-Engine. 衛星角色 = story NPC expected to become playable later (cf. §1.3). box = the player's owned roster ("deep box" = many Agents, flexible teams).
+**Investment notation**
+- 0+1 / 6+5 = Mindscape level + signature W-Engine refinement (0+1 = M0 + signature R1; trailing 0 = no signature). X影／X命 = Mindscape X. 專武 = signature W-Engine (§5 W-Engines lines).
+- 畢業 = graduated (§4.7); 小畢業 ≈ Usable→Graduated, 大畢業 ≈ Perfect; 武備無缺 = the in-game "build complete" indicator. 練度 = investment level. 售後／補強 = a later Agent who upgrades an earlier one's team/value (build-priority relevant, §7). 倉管 = a powercrept, unused Agent.
 
-**Investment & build**
-- 0+1 / 6+5 = Mindscape level + signature W-Engine refinement (0+1 = M0 + signature R1; trailing 0 = no signature). X影／X命 = Mindscape X.
-- 畢業 = graduated (§4.7); 小畢業 ≈ Usable→Graduated, 大畢業 ≈ Perfect; 武備無缺 = the in-game "build complete" indicator. 練度 = investment level. 面板 = sheet stats; 局外 = sheet (pre-combat) values, 局內 = in-combat values after buffs.
-- 詞條 = disc stats （主詞條 main / 副詞條 sub). 有效詞條 = useful rolls (§4.7). 雙暴 = CRIT Rate + CRIT DMG together. 大攻擊／小攻擊 = ATK% / flat ATK substats (likewise 大防禦／小防禦， 大生命／小生命）.
-- 某某2／某某4 = wearing 2pc/4pc of set 某某 (set short name; e.g. 4雷暴 = Thunder Metal 4pc). 32穿 = 32% PEN pattern (§3.6). 堆／凹 = stacking a stat as high as possible / grinding for rolls. 歪詞條 = rolls landing on useless substats.
-- 狗糧 = cheap enhancement fodder (here: Combat Simulation materials; 狗糧本 = Combat Simulation). 體力／電池 = Battery. 驅動本 = Area Patrol (disc farming). 材料本 = Combat Simulation / Expert Challenge. 周本 = Notorious Hunt (weekly boss materials). 武器 = W-Engine. 聖遺物／遺器 = Drive Discs (borrowed from Genshin/HSR).
+**Drive Discs & stats**
+- 詞條 = disc stats （主詞條 main / 副詞條 sub, §3.1–§3.3). 有效詞條 = useful rolls (§4.7). 歪詞條 = rolls landing on useless substats. 雙暴 = CRIT Rate + CRIT DMG together. 大攻擊／小攻擊 = ATK% / flat ATK substats (likewise 大防禦／小防禦， 大生命／小生命）.
+- 某某2／某某4 = wearing 2pc/4pc of set 某某 (set short name; e.g. 4雷暴 = Thunder Metal 4pc). 32穿 = 32% PEN pattern (§3.6). 堆／凹 = stacking a stat as high as possible / grinding for rolls.
+- 面板 = sheet stats; 局外 = sheet (pre-combat) values, 局內 = in-combat values after buffs (§4.1–§4.2). 乘區 = damage zones (§4.1). 倍率 = skill multiplier. 減防 = DEF reduction (only Nicole applies it as an Agent debuff, §4.1). 暴擊率溢出 = CRIT Rate overcap past 100% in-combat (§4.1). 異常條污染 = Anomaly gauge dilution by a low-AP same-attribute teammate (§4.1).
+- 體力／電池 = Battery. 驅動本 = Area Patrol (disc farming, §3.4). 材料本 = Combat Simulation / Expert Challenge. 周本 = Notorious Hunt (weekly boss materials). 狗糧 = cheap enhancement fodder (Combat Simulation materials). 武器 = W-Engine. 聖遺物／遺器 = Drive Discs (borrowed from Genshin/HSR).
 
-**Combat & roles**
-- 主C = main carry (the team's primary damage dealer). 輔助 = support (any Agent raising the carry's output or survival). 拐 = a buffer, or the act of buffing the carry. 直傷 = direct damage (non-Anomaly damage dealers; Miyabi counts as direct-damage style despite being Anomaly).
-- 站場 = on-field carry play; 速切 = quick-swap play (short on-field bursts, off-field damage continues). 合軸 = a long skill keeps executing after swapping out. 後台 = off-field.
-- A（平A) = Basic Attack. E = Special Attack. 強E／強特 = EX Special Attack. Q／大招 = Ultimate. 閃反 = Dodge Counter. 振刀／彈刀 = Defensive Assist (parry). 拼刀 = Armorer Counter Assist against control attacks (Defense Agents later gained it too).
-- 紅光 = an enemy attack that can only be Perfect Dodged. 金光／黃光 = an attack that can be Defensive-Assisted. 彩光 = a heavy enemy attack. 紫光 = an enemy control attack (telegraphed purple).
-- 無敵幀 = invincibility frames (most EX Specials, Chain Attacks, Ultimates). 爆發 = burst (damage concentrated in the Stun window); 核爆 = extreme burst. 乘區 = damage zones (§4.1). 倍率 = skill multiplier. 手部乘區 = "the hands zone" — execution skill as a damage factor.
-- 減防 = DEF reduction (only Nicole applies it as an Agent debuff). 韌性／失衡條 = Daze gauge. 異常條 = Anomaly buildup gauge. 異常條污染 = gauge dilution by a low-AP same-attribute teammate (§4.1). 鎖條 = gauge lock (§4.1). 暴擊率溢出 = CRIT Rate overcap past 100% in-combat (§4.1).
-- 雙反 = triggering Dodge Counter + Defensive Assist on the same attack (officially 支援反擊 since 2.1). 雙連攜 = cancelling a Chain Attack to re-trigger the carry's Chain. 瞬大 = frame-tight Ultimate cancel into the Stun window. 聚怪 = grouping enemies. 豆 = an Agent's stack resource (e.g. Ellen's charges, Miyabi's Fallen Frost). 三蓄 = three-stage charged Basic Attack. 刮痧 = negligible damage. 喝湯 = benefiting from content added for another Agent. 售後／補強 = a later Agent who upgrades an earlier one's team/value. 倉管 = a powercrept, unused Agent ("warehouse manager").
-
-**Endgame**
-- 深淵 = Shiyu Defense + Deadly Assault (the recurring endgame). 滿星 = Deadly Assault 3★ (20,000 pts/stage). 凹分 = score-pushing past clear thresholds. 水溫 = a cycle's overall difficulty (enemy HP/ATK/DEF/aggression). 環境 = the cycle's enemy weaknesses, stage mechanics and buffs. 專怪 = an enemy tailored to favor one specific Agent. 上／中／下路 = the three boss lanes (§7.3). 爬塔 = Simulated Battle Trial (tower mode). 周常 = weekly commission (Hollow Zero; Maze mode since 3.1). 搜打撤 = Maze （迷宮詭域） extraction mode (3.1+).
+**Roles & team building**
+- 主C = main carry (the team's primary damage dealer). 輔助 = support (any Agent raising the carry's output or survival). 拐 = a buffer, or the act of buffing the carry. 直傷 = direct damage (non-Anomaly damage dealers; Miyabi counts as direct-damage style despite being Anomaly). 站場 = on-field carry play; 速切 = quick-swap play (short on-field bursts with off-field damage, §7). box = the player's owned roster ("deep box" = many Agents, flexible teams).
 
 **Agent nicknames** （通稱）: 狼叔 = Von Lycaon · 鯊魚妹 = Ellen Joe · 女僕長 = Rina · 小女僕 = Corin · 火刀妹／瑪卡巴卡 = Soldier 11 · 熊哥 = Ben Bigger · 社長 = Koleda · 電鑽哥 = Anton · 貓貓 = Pulchra · 嘉音／大明星 = Astra Yao · 大安比／SP安比 = Soldier 0 - Anby · vva = Vivian · 師父 = Yixuan · 小老虎／大師姐 = Ju Fufu · 章魚妹 = Yidhari · 電話妹 = Dialyn · 小照 = Zhao · 小光／二師姐 = Ye Shunguang · 傻子蛇 = Cissia · SP比利 = Starlight - Billy Kid · 佩佩 = Pyrois · 蕾米 = Remielle · 馬娘 = Sigrid · 督查 = Severian · 御三家 = Billy + Nicole + Anby · 雅南柚 = Miyabi + Nangong Yu + Yuzuha · 三小隻 = the Angels of Delusion trio (Sunna, Nangong Yu, Aria).
 
