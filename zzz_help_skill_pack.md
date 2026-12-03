@@ -11,7 +11,7 @@ This one file is the complete zzz_help skill for AI assistants that cannot clone
 - **Part 2 — Index & router:** question routing table plus line indexes into Part 3.
 - **Part 3 — Knowledge base:** the full verified ZZZ v3.4 reference (64 Agents, 32 Drive Disc sets, costs, breakpoints, source ledger, EN↔zh-TW lookup).
 
-**Install:** save this file as a skill named `zzz_help` (if a skill named `zzzhelper` already exists, overwrite/update it with this file). Answer ZZZ questions by reading Part 2 first, then only the Part 3 line ranges it points to. Line numbers in Part 2 are absolute line numbers in this file.
+**Install:** save this file as a skill named `zzz_help` (if a skill named `zzzhelper` already exists, overwrite/update it with this file). If your platform's naming rules require hyphens instead of underscores, `zzz-help` is the same skill. Answer ZZZ questions by reading Part 2 first, then only the Part 3 line ranges it points to. Line numbers in Part 2 are absolute line numbers in this file.
 
 Source repo: https://github.com/will095614/ZzzAgentHelper (multi-file version, same content).
 
